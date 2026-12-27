@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite this repository."
+title: "erdos728-small-prime: Independent Lean 4 / Mathlib formalization of the small-prime annihilation proof of Erdős Problem #728"
+type: software
+authors:
+  - family-names: Li
+    given-names: Shangru
+    affiliation: "Chengdu Jincheng College, Chengdu, Sichuan, China"
+repository-code: "https://github.com/lizhengyang-byte/erdos728-small-prime"
+license: MIT
+keywords:
+  - Lean 4
+  - Mathlib
+  - Erdős Problem 728
+  - formalization
+  - p-adic valuation
